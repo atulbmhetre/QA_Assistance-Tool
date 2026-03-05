@@ -1,0 +1,20 @@
+ollama run llama3 --nowordwrap < "C:\Users\DELL\Downloads\Test Case Prompt.txt" 2>nul
+
+or 
+
+ollama run llama3 < "C:\Users\DELL\Downloads\Test Case Prompt.txt" > "C:\Users\DELL\Downloads\output.txt" 2>nul
+
+================================================================
+ollama pull phi3
+ollama run phi3 --nowordwrap < "C:\Users\DELL\Downloads\Test Case Prompt.txt" > "C:\Users\DELL\Downloads\output_phi3.txt" 2>nul
+
+================================================================
+ollama pull mistral
+
+ollama run mistral --nowordwrap < "C:\Users\DELL\Downloads\Test Case Prompt.txt" > "C:\Users\DELL\Downloads\output_mistral.txt" 2>nul
+
+================================================================
+
+mvn exec:java -e -D exec.mainClass=com.microsoft.playwright.CLI -D exec.args="codegen https://opensource-demo.orangehrmlive.com"
+
+===============================================================
